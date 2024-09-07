@@ -2,23 +2,8 @@
 
 ## Roles y Tareas
 
-### Líder de Proyecto, Líder de Analítica 1:
+### Líder de Proyecto:
 - **Nombre:** Santiago tapias
-- **Tareas realizadas:**
-  - Preparación de los datos
-  - Algoritmo SVM
-  - Presentación Canva
-  - Revisión rubrica de calificación
-  - Revisión redacción en las descripciones
-- **Horas dedicadas:** 12
-- **Retos enfrentados:**
-  - Disminuir el tiempo del algoritmo SVM para que no superara los 20 minutos en el momento de la ejecución
-- **Soluciones planteadas:**
-  - Acotar los hiperparametros e iterar varias veces para encontrar una franja de tiempo aceptable.
-  - Se plantea el algoritmo SVM por su capacidad de distribuir datos de gran magnitud y desbalanceados en diferentes clases, en este caso ODS
-
-### Líder de Negocio, Líder de Analítica 2:
-- **Nombre:** Obed Cabanzo
 - **Tareas realizadas:**
   - Tarea 1 
 - **Horas dedicadas:** 999
@@ -27,8 +12,45 @@
 - **Soluciones planteadas:**
   - Solución 1 
 
-### Líder de Datos, Líder de Analítica 3:
+### Líder de Negocio:
+- **Nombre:** Obed Cabanzo
+- **Tareas realizadas:**
+  - Implementación de TfidfVectorizer.
+  - Ajuste de hiperparámetros mediante GridSearchCV para optimizar el modelo del algoritmo número 1.
+  - Optimización del hiperparámetro `max_features` para mejorar la representación de textos y reducir el ruido en los datos.
+  - Revisar las palabras más relevantes obtenidas mediante TfidfVectorizer para cada ODS (3, 4, 5) y relacionar estas palabras con las opiniones ciudadanas y los objetivos de cada ODS.
+   - Evaluar qué tan bien estas palabras reflejan las preocupaciones o temas principales de las opiniones.
+   - Utilizar los resultados del análisis para sugerir estrategias que la organización pueda implementar en relación con los ODS y enfocar las estrategias en acciones concretas que aborden los problemas identificados en las opiniones.
+   - Explicar cómo el análisis de las palabras clave y la clasificación de las opiniones pueden ayudar a la organización a tomar decisiones informadas.  
+
+- **Horas dedicadas:** 999
+- **Retos enfrentados:**
+  - Seleccionar el número óptimo de características que representen mejor los textos sin introducir ruido.
+  - Pulir el preprocesamiento de los datos para realizar una análisis adecuado de las palabras.
+  - Evaluar de manera objetiva si las palabras identificadas reflejan adecuadamente los temas principales de las opiniones ciudadanas.
+  - Traducir los resultados del análisis de datos en recomendaciones accionables para la organización, asegurando que las estrategias propuestas sean viables, alineadas con los ODS y efectivas para abordar los problemas detectados.
+
+
+
+  
+- **Soluciones planteadas:**
+  - Solución 1: Utilizar GridSearchCV con validación cruzada (cv=10) para ajustar el hiperparámetro `max_features` y maximizar el F1-score ponderado, equilibrando la precisión y el recall entre clases multiclase.
+
+
+
+
+### Líder de Datos:
 - **Nombre:** Juan Felipe Lancheros
+- **Tareas realizadas:**
+  - Tarea 1 
+- **Horas dedicadas:** 999
+- **Retos enfrentados:**
+  - Reto 1
+- **Soluciones planteadas:**
+  - Solución 1 
+
+### Líder de Analítica:
+- **Nombre:** Santiago tapias
 - **Tareas realizadas:**
   - Tarea 1 
 - **Horas dedicadas:** 999
