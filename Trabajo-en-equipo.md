@@ -3,6 +3,16 @@
 ## Roles y Tareas
 
 ### Líder de Proyecto:
+- **Nombre:** Obed Cabanzo
+- **Tareas realizadas:**
+  - Realizar distribución de tareas y planeación de horarios de entrega
+- **Horas dedicadas:** Menor 1 hora
+- **Retos enfrentados:**
+  - Planeación de horarios para completar consecutivamente: contexto del negocio, preparación del ambiente de ejecución, entendimiento y limpieza de datos, modelado y evalución, resultados y persistencia del modelo. Teniendo en cuenta que algunas etapas eran dependientes entre ellas.
+- **Soluciones planteadas:**
+  - Se establecieron limites en plazos de entrega para asegurar la completitud de una etapa y continuar con la siguiente. 
+
+### Líder de Negocio:
 - **Nombre:** Santiago tapias
 - **Tareas realizadas:**
   - Tarea 1 
@@ -12,7 +22,18 @@
 - **Soluciones planteadas:**
   - Solución 1 
 
-### Líder de Negocio:
+### Líder de Datos:
+- **Nombre:** Juan Felipe Lancheros
+- **Tareas realizadas:**
+  - Tarea 1 
+- **Horas dedicadas:** 999
+- **Retos enfrentados:**
+  - Reto 1
+- **Soluciones planteadas:**
+  - Solución 1 
+
+### Líderes de Analítica:
+
 - **Nombre:** Obed Cabanzo
 - **Tareas realizadas:**
   - Implementación de TfidfVectorizer.
@@ -36,10 +57,7 @@
   - Traducir los resultados de las palabras clave en estrategias accionables asegurando que estas estén alineadas con los ODS y enfocadas en los problemas detectados.
 
 
-
-
-### Líder de Datos:
-- **Nombre:** Juan Felipe Lancheros
+- **Nombre:** Santiago tapias
 - **Tareas realizadas:**
   - Tarea 1 
 - **Horas dedicadas:** 999
@@ -48,8 +66,7 @@
 - **Soluciones planteadas:**
   - Solución 1 
 
-### Líder de Analítica:
-- **Nombre:** Santiago tapias
+- **Nombre:** Juan Felipe Lancheros
 - **Tareas realizadas:**
   - Tarea 1 
 - **Horas dedicadas:** 999
@@ -73,4 +90,4 @@
   
 ## Puntos a Mejorar
 - **Mejoras para la siguiente entrega:** 
-  - Se debe mejorar
+  - Alternativas de solución para el cumplimiento en tiempos entrega deben ser reevaluados. Cuando un integrante no entrega a tiempo una etapa que resulta crucial para la continuación del proyecto se deben extender los plazos de entrega por lo que se debe llegar a un acuerdo con respecto a una solución que permita garantizar que la etapa quede resuelta, eficientemente y con respuestas precisas en el tiempo establecido.
