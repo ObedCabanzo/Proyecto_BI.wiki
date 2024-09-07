@@ -13,6 +13,7 @@
   - Disminuir el tiempo del algoritmo SVM para que no superara los 20 minutos en el momento de la ejecución
 - **Soluciones planteadas:**
   - Acotar los hiperparametros e iterar varias veces para encontrar una franja de tiempo aceptable.
+  - Se plantea el algoritmo SVM por su capacidad de distribuir datos de gran magnitud y desbalanceados en diferentes clases, en este caso ODS
 
 ### Líder de Negocio:
 - **Nombre:** Obed Cabanzo
