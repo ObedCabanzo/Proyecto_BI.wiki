@@ -12,15 +12,17 @@
 - **Soluciones planteadas:**
   - Se establecieron limites en plazos de entrega para asegurar la completitud de una etapa y continuar con la siguiente. 
 
-### Líder de Negocio:
+### Líder de Negocio y analítica:
 - **Nombre:** Santiago tapias
 - **Tareas realizadas:**
-  - Tarea 1 
-- **Horas dedicadas:** 999
+  - Algoritmo SVM
+  - Revisión de redacción y análisis de lo realizados
+  - Participation en la preparación de los datos 
+- **Horas dedicadas:** 12
 - **Retos enfrentados:**
-  - Reto 1
+  - Hiper-parametros del SVM para que no se demorara más de 10 minutos
 - **Soluciones planteadas:**
-  - Solución 1 
+  - Se acotaron los parametros y se itero varias veces hasta obtener un valor optimo en los resultados 
 
 ### Líder de Datos:
 - **Nombre:** Juan Felipe Lancheros
