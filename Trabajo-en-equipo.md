@@ -17,7 +17,6 @@
 - **Tareas realizadas:**
   - Implementación de TfidfVectorizer.
   - Ajuste de hiperparámetros mediante GridSearchCV para optimizar el modelo del algoritmo número 1.
-  - Optimización del hiperparámetro `max_features` para mejorar la representación de textos y reducir el ruido en los datos.
   - Revisar las palabras más relevantes obtenidas mediante TfidfVectorizer para cada ODS (3, 4, 5) y relacionar estas palabras con las opiniones ciudadanas y los objetivos de cada ODS.
    - Evaluar qué tan bien estas palabras reflejan las preocupaciones o temas principales de las opiniones.
    - Utilizar los resultados del análisis para sugerir estrategias que la organización pueda implementar en relación con los ODS y enfocar las estrategias en acciones concretas que aborden los problemas identificados en las opiniones.
@@ -29,12 +28,12 @@
   - Pulir el preprocesamiento de los datos para realizar una análisis adecuado de las palabras.
   - Evaluar de manera objetiva si las palabras identificadas reflejan adecuadamente los temas principales de las opiniones ciudadanas.
   - Traducir los resultados del análisis de datos en recomendaciones accionables para la organización, asegurando que las estrategias propuestas sean viables, alineadas con los ODS y efectivas para abordar los problemas detectados.
-
-
-
   
 - **Soluciones planteadas:**
-  - Solución 1: Utilizar GridSearchCV con validación cruzada (cv=10) para ajustar el hiperparámetro `max_features` y maximizar el F1-score ponderado, equilibrando la precisión y el recall entre clases multiclase.
+  - Utilizar GridSearchCV con validación cruzada (cv=10) para ajustar el hiperparámetro `max_features` y maximizar el F1-score ponderado, equilibrando la precisión y el recall entre clases multiclase.
+  - Refinar el preprocesamiento de los datos mejorando la lista de stop words con librerias en español y listas personalizadas y aplicando técnicas adicionales para manejar ruido en los textos, asegurando una representación más precisa de las palabras clave.
+  - Implementar herramientas de visualización de datos para evaluar de forma más clara la correspondencia entre palabras clave y temas principales, facilitando la toma de decisiones.
+  - Traducir los resultados de las palabras clave en estrategias accionables asegurando que estas estén alineadas con los ODS y enfocadas en los problemas detectados.
 
 
 
