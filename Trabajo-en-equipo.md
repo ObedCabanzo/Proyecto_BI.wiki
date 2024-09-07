@@ -3,7 +3,7 @@
 ## Roles y Tareas
 
 ### Líder de Proyecto:
-- **Nombre:** [Nombre del líder de proyecto]
+- **Nombre:** [Santiago Tapias]
 - **Tareas realizadas:**
   - Gestión del proyecto, incluyendo la definición de fechas y asignación de tareas.
   - Verificación de la equidad en la carga de trabajo.
