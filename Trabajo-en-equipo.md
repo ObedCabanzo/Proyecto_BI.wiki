@@ -8,6 +8,8 @@
   - Preparación de los datos
   - Algoritmo SVM
   - Presentación Canva
+  - Revisión rubrica de calificación
+  - Revisión redacción en las descripciones
 - **Horas dedicadas:** 12
 - **Retos enfrentados:**
   - Disminuir el tiempo del algoritmo SVM para que no superara los 20 minutos en el momento de la ejecución
