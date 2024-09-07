@@ -5,12 +5,13 @@
 ### Líder de Proyecto:
 - **Nombre:** Santiago tapias
 - **Tareas realizadas:**
-  - Tarea 1 
-- **Horas dedicadas:** 999
+  - Preparación de los datos
+  - Algoritmo SVM
+- **Horas dedicadas:** 8
 - **Retos enfrentados:**
-  - Reto 1
+  - Disminuir el tiempo del algoritmo SVM para que no superara los 20 minutos en el momento de la ejecución
 - **Soluciones planteadas:**
-  - Solución 1 
+  - Acotar los hiperparametros e iterar varias veces para encontrar una franja de tiempo aceptable.
 
 ### Líder de Negocio:
 - **Nombre:** Obed Cabanzo
