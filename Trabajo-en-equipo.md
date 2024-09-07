@@ -2,7 +2,7 @@
 
 ## Roles y Tareas
 
-### Líder de Proyecto, Líder de Analítica:
+### Líder de Proyecto, Líder de Analítica 1:
 - **Nombre:** Santiago tapias
 - **Tareas realizadas:**
   - Preparación de los datos
@@ -15,7 +15,7 @@
   - Acotar los hiperparametros e iterar varias veces para encontrar una franja de tiempo aceptable.
   - Se plantea el algoritmo SVM por su capacidad de distribuir datos de gran magnitud y desbalanceados en diferentes clases, en este caso ODS
 
-### Líder de Negocio:
+### Líder de Negocio, Líder de Analítica 2:
 - **Nombre:** Obed Cabanzo
 - **Tareas realizadas:**
   - Tarea 1 
@@ -25,7 +25,7 @@
 - **Soluciones planteadas:**
   - Solución 1 
 
-### Líder de Datos:
+### Líder de Datos, Líder de Analítica 3:
 - **Nombre:** Juan Felipe Lancheros
 - **Tareas realizadas:**
   - Tarea 1 
