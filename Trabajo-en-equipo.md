@@ -2,11 +2,12 @@
 
 ## Roles y Tareas
 
-### Líder de Proyecto:
+### Líder de Proyecto, Líder de Analítica:
 - **Nombre:** Santiago tapias
 - **Tareas realizadas:**
   - Preparación de los datos
   - Algoritmo SVM
+  - Presentación Canva
 - **Horas dedicadas:** 8
 - **Retos enfrentados:**
   - Disminuir el tiempo del algoritmo SVM para que no superara los 20 minutos en el momento de la ejecución
@@ -25,16 +26,6 @@
 
 ### Líder de Datos:
 - **Nombre:** Juan Felipe Lancheros
-- **Tareas realizadas:**
-  - Tarea 1 
-- **Horas dedicadas:** 999
-- **Retos enfrentados:**
-  - Reto 1
-- **Soluciones planteadas:**
-  - Solución 1 
-
-### Líder de Analítica:
-- **Nombre:** Santiago tapias
 - **Tareas realizadas:**
   - Tarea 1 
 - **Horas dedicadas:** 999
