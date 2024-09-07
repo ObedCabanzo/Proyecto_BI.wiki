@@ -13,7 +13,7 @@
   - Solución 1 
 
 ### Líder de Negocio:
-- **Nombre:** Santiago tapias
+- **Nombre:** Obed Cabanzo
 - **Tareas realizadas:**
   - Tarea 1 
 - **Horas dedicadas:** 999
@@ -23,7 +23,7 @@
   - Solución 1 
 
 ### Líder de Datos:
-- **Nombre:** Santiago tapias
+- **Nombre:** Juan Felipe Lancheros
 - **Tareas realizadas:**
   - Tarea 1 
 - **Horas dedicadas:** 999
@@ -43,11 +43,11 @@
   - Solución 1 
 
 ## Algoritmo Trabajado
-- **Descripción del algoritmo:** El algoritmo...
+- **Descripción del algoritmo:**  El algoritmo SVM (Máquinas de Vectores de Soporte) es un modelo de clasificación que busca un hiperplano que maximiza el margen entre clases. Usa núcleos como 'linear' y 'rbf' para manejar datos lineal y no linealmente separables.
 - **Retos enfrentados:** 
-  - Los retos engrentados fueron...
+  - Los retos enfrentados fueron la selección adecuada de los hiperparámetros (C, gamma) y la complejidad en la separación de clases no lineales con el kernel rbf.
 - **Soluciones planteadas:**
-  - Se plantearon las siguientes soluciones..
+  - Se plantearon las siguientes soluciones: la optimización de los hiperparámetros mediante validación cruzada y el ajuste del kernel rbf para mejorar la separación de las clases en espacios no lineales.
 
 ## Distribución de Puntos
 - Reflexión sobre la distribución de 100 puntos entre los integrantes:
