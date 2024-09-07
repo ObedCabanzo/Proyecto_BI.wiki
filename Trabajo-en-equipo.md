@@ -59,15 +59,6 @@
   - Traducir los resultados de las palabras clave en estrategias accionables asegurando que estas estén alineadas con los ODS y enfocadas en los problemas detectados.
 
 
-- **Nombre:** Santiago tapias
-- **Tareas realizadas:**
-  - Tarea 1 
-- **Horas dedicadas:** 999
-- **Retos enfrentados:**
-  - Reto 1
-- **Soluciones planteadas:**
-  - Solución 1 
-
 - **Nombre:** Juan Felipe Lancheros
 - **Tareas realizadas:**
   - Tarea 1 
