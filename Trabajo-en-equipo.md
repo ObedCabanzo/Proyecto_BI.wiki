@@ -18,7 +18,7 @@
   - Algoritmo SVM
   - Revisión de redacción y análisis de lo realizados
   - Participation en la preparación de los datos 
-  - Creación y edición de la presentación
+  - Generación y edición de la presentación
 - **Horas dedicadas:** 18
 - **Retos enfrentados:**
   - Hiper-parametros del SVM para que no se demorara más de 10 minutos
@@ -29,12 +29,14 @@
 ### Líder de Datos:
 - **Nombre:** Juan Felipe Lancheros
 - **Tareas realizadas:**
-  - Tarea 1 
-- **Horas dedicadas:** 3
+  - Algoritmo Árbol de decisión
+  - Preparación de los datos: perfilamiento y calidad 
+  - Garantía de entrega en el repositorio
+- **Horas dedicadas:** 9
 - **Retos enfrentados:**
-  - Reto 1
+  - Manejo del pipeline 
 - **Soluciones planteadas:**
-  - Solución 1 
+  - Generación de procesos espejo frente a lo desarrollado
 
 ### Líderes de Analítica:
 
@@ -63,12 +65,13 @@
 
 - **Nombre:** Juan Felipe Lancheros
 - **Tareas realizadas:**
-  - Tarea 1 
-- **Horas dedicadas:** 12
+  - Definición del mejor modelo según las métricas calculadas
+  - Pruebas de configuraciones según los valores de los hiperparámetros en el árbol de decisión
+- **Horas dedicadas:** 10
 - **Retos enfrentados:**
-  - Reto 1
+  - Variación de resultados entre ejecuciones
 - **Soluciones planteadas:**
-  - Solución 1 
+  - Establecimiento de guideline según las celdas de código de todo el cuaderno 
 
 ## Algoritmo Trabajado
 - **Descripción del algoritmo:**  El algoritmo SVM (Máquinas de Vectores de Soporte) es un modelo de clasificación que busca un hiperplano que maximiza el margen entre clases. Usa núcleos como 'linear' y 'rbf' para manejar datos lineal y no linealmente separables.
