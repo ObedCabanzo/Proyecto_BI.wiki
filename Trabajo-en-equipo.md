@@ -19,7 +19,7 @@
   - Revisión de redacción y análisis de lo realizados
   - Participation en la preparación de los datos 
   - Creación y edición de la presentación
-- **Horas dedicadas:** 12
+- **Horas dedicadas:** 18
 - **Retos enfrentados:**
   - Hiper-parametros del SVM para que no se demorara más de 10 minutos
 - **Soluciones planteadas:**
@@ -30,7 +30,7 @@
 - **Nombre:** Juan Felipe Lancheros
 - **Tareas realizadas:**
   - Tarea 1 
-- **Horas dedicadas:** 999
+- **Horas dedicadas:** 3
 - **Retos enfrentados:**
   - Reto 1
 - **Soluciones planteadas:**
@@ -47,7 +47,7 @@
    - Utilizar los resultados del análisis para sugerir estrategias que la organización pueda implementar en relación con los ODS y enfocar las estrategias en acciones concretas que aborden los problemas identificados en las opiniones.
    - Explicar cómo el análisis de las palabras clave y la clasificación de las opiniones pueden ayudar a la organización a tomar decisiones informadas.  
 
-- **Horas dedicadas:** 999
+- **Horas dedicadas:** 12
 - **Retos enfrentados:**
   - Seleccionar el número óptimo de características que representen mejor los textos sin introducir ruido.
   - Pulir el preprocesamiento de los datos para realizar una análisis adecuado de las palabras.
@@ -64,7 +64,7 @@
 - **Nombre:** Juan Felipe Lancheros
 - **Tareas realizadas:**
   - Tarea 1 
-- **Horas dedicadas:** 999
+- **Horas dedicadas:** 12
 - **Retos enfrentados:**
   - Reto 1
 - **Soluciones planteadas:**
