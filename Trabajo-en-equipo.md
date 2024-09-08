@@ -18,6 +18,7 @@
   - Algoritmo SVM
   - Revisión de redacción y análisis de lo realizados
   - Participation en la preparación de los datos 
+  - Creación y edición de la presentación
 - **Horas dedicadas:** 12
 - **Retos enfrentados:**
   - Hiper-parametros del SVM para que no se demorara más de 10 minutos
