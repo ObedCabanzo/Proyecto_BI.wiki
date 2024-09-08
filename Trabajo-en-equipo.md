@@ -24,6 +24,7 @@
   - Hiper-parametros del SVM para que no se demorara más de 10 minutos
 - **Soluciones planteadas:**
   - Se acotaron los parametros y se itero varias veces hasta obtener un valor optimo en los resultados 
+  - Utilizar GridSearchCV para ajustar el hiperparámetro al valor de f1 score, esto con el fin de que la maquina encontrara el valor y no se tuviera que iterar buscando estos parametros.
 
 ### Líder de Datos:
 - **Nombre:** Juan Felipe Lancheros
