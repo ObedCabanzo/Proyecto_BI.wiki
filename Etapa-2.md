@@ -1,3 +1,2 @@
-- [Documento]()
+- [Documento](https://github.com/ObedCabanzo/Proyecto_BI/blob/main/Etapa2/BI%20-%20P1.2.%20Documento.pdf)
 - [Video]()
-- [Predicciones]()
